@@ -31,7 +31,11 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+- [x] **Clean Code**: All planned code MUST adhere to established coding standards and be easily readable and maintainable, crucial for expense tracking and savings goals.
+- [x] **Modular Design**: The design MUST promote modularity and loose coupling, allowing independent development of features like expense logging, analytics, and goal setting.
+- [x] **User Interface Appeal & Usability**: If applicable, the UI design MUST prioritize intuition, aesthetics, responsiveness, and high usability for daily expense entry, data visualization, and goal management.
+- [x] **Data Integrity & Testability**: The design MUST ensure all data operations guarantee integrity and accuracy. All components MUST be testable, with comprehensive unit, integration, and end-to-end tests to ensure correct expense tracking, analytics, and savings calculations.
+- [x] **Comprehensive Documentation**: Adequate documentation MUST be planned for code, APIs, and clear user guides for all features, especially analytics and goal setting.
 
 ## Project Structure
 

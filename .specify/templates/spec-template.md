@@ -5,6 +5,16 @@
 **Status**: Draft  
 **Input**: User description: "$ARGUMENTS"
 
+## Constitution Alignment *(mandatory)*
+
+This section ensures that the feature specification aligns with the project's core principles as defined in the `constitution.md`.
+
+- [ ] **Clean Code**: Requirements MUST promote clean, readable, and maintainable code.
+- [ ] **Modular Design**: The feature design MUST support modularity and loose coupling.
+- [ ] **User Interface Appeal & Usability**: If applicable, UI/UX requirements MUST prioritize intuition, aesthetics, responsiveness, and high usability for daily expense entry, data visualization, and goal management.
+- [ ] **Data Integrity & Testability**: All specified functionality MUST ensure data integrity and accuracy, and be testable with clear acceptance criteria for various test types.
+- [ ] **Comprehensive Documentation**: The specification MUST include requirements for necessary documentation (code, API, user guides) to ensure clarity for all features, especially analytics and goal setting.
+
 ## User Scenarios & Testing *(mandatory)*
 
 <!--

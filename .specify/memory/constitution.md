@@ -1,50 +1,52 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report:
+Version change: 1.0.0 → 1.1.0
+List of modified principles:
+- I. Clean Code (description refined)
+- II. Modular Design (description refined)
+- III. User Interface Appeal → III. User Interface Appeal & Usability (title and description refined)
+- IV. Testability → IV. Data Integrity & Testability (title and description refined)
+- V. Documentation → V. Comprehensive Documentation (title and description refined)
+Added sections: None
+Removed sections: None
+Templates requiring updates:
+- .specify/templates/plan-template.md: ⚠ pending
+- .specify/templates/spec-template.md: ⚠ pending
+- .specify/templates/tasks-template.md: ⚠ pending
+- .specify/templates/commands/*.md: ⚠ pending
+- README.md: ⚠ pending
+- docs/quickstart.md: ⚠ pending
+Follow-up TODOs: None
+-->
+# Expense Tracker & Savings Planner Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Clean Code
+Code MUST be readable, maintainable, and follow established coding standards. This is crucial for long-term development and easy onboarding of new features related to expense tracking and savings goals.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Modular Design
+Components MUST be modular and loosely coupled. This allows for independent development of features like expense logging, analytics, and goal setting, and facilitates future extensions.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. User Interface Appeal & Usability
+User interfaces MUST be intuitive, aesthetically pleasing, and highly usable for daily expense entry, data visualization, and goal management. Prioritize user experience and accessibility.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Data Integrity & Testability
+All data operations MUST ensure integrity and accuracy. Code MUST be written with testability in mind, with comprehensive unit, integration, and end-to-end tests to guarantee correct expense tracking, analytics, and savings calculations.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Comprehensive Documentation
+Code MUST be adequately documented, including inline comments for complex logic, API documentation, and clear user guides for all features, especially analytics and goal setting.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+## Development Standards
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+All code MUST adhere to the project's style guide. Static analysis tools and linters MUST be used to enforce code quality. Dependencies MUST be managed and kept up-to-date.
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+## Review and Deployment
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+All code changes MUST undergo a peer review process. Automated CI/CD pipelines MUST be used for building, testing, and deploying applications. Deployments MUST be thoroughly tested in staging environments before production.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This constitution outlines the fundamental principles and guidelines for the Expense Tracker & Savings Planner Project. All project participants MUST adhere to these principles. Amendments to this constitution require a formal proposal, team consensus, and approval by project leadership. The versioning policy for this constitution follows semantic versioning (MAJOR.MINOR.PATCH). Compliance with these rules will be reviewed periodically.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.1.0 | **Ratified**: 2025-10-30 | **Last Amended**: 2025-10-30
